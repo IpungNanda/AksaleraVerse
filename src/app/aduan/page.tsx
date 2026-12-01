@@ -128,7 +128,7 @@ export default function AduanPage() {
     }
 
     // Nomor tujuan WhatsApp BEM KM UNISRI (format internasional tanpa +).
-    const nomorTujuan = "6289513132498";
+    const nomorTujuan = "6285603587175";
 
     const pesanWhatsApp = [
       "📢 *ADUAN MAHASISWA — AKSALERAVERSE*",
